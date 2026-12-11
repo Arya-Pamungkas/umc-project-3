@@ -1,0 +1,9 @@
+{
+  "name": "web-pembelajaran-perkalian-sd",
+  "version": "1.0.0",
+  "description": "Website Media Pembelajaran Matematika Kelas 4 SD terintegrasi dengan Game Super Mario Perkalian 100",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  }
+}

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media Pembelajaran Matematika Kelas 4 SD — Bilangan Cacah Sampai 100</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/portal.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#beranda" class="brand">
+        <span class="brand-icon">📐</span>
+        <div class="brand-text">
+          <strong>MATHKIDS 4 SD</strong>
+          <small>Kurikulum Merdeka</small>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#materi">Materi Perkalian</a></li>
+        <li><a href="#latihan">Latihan Cepat</a></li>
+        <li><a href="#game-zona" class="nav-cta">🎮 Mainkan Game</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header id="beranda" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="pill-badge">KELAS 4 SD • BAB BILANGAN CACAH</span>
+        <h1>Belajar <span>Perkalian Bilangan Cacah</span> Sampai 100 Jadi Seru!</h1>
+        <p>
+          Pahami konsep perkalian sebagai penjumlahan berulang, pelajari trik berhitung cepat, dan uji kemampuanmu dalam petualangan <strong>Super Mario Perkalian 100</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#game-zona" class="btn btn-primary">🎮 Mulai Main Game</a>
+          <a href="#materi" class="btn btn-outline">📖 Pelajari Materi</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="preview-card">
+          <div class="preview-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="preview-title">Super Mario Perkalian 100</span>
+          </div>
+          <div class="preview-body">
+            <div class="mario-banner">
+              <div class="q-block-demo">?</div>
+              <div class="demo-eq">8 × 7 = 56</div>
+              <p>Sundul blok tanda tanya, jawab soal, dan kumpulkan koin emas!</p>
+              <a href="#game-zona" class="btn btn-warning">Main Sekarang ▼</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MATERI PEMBELAJARAN -->
+  <section id="materi" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">RINGKASAN MATERI</span>
+        <h2>Konsep Perkalian Bilangan Cacah (Hasil ≤ 100)</h2>
+        <p>Tiga cara mudah memahami dan menghitung perkalian sebelum bermain game:</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="info-card">
+          <div class="card-icon blue">➕</div>
+          <h3>1. Penjumlahan Berulang</h3>
+          <p>Perkalian adalah penjumlahan bilangan yang sama secara berulang.</p>
+          <div class="example-box">
+            <strong>Contoh: 4 × 6</strong><br>
+            Artinya ada 4 kelompok berisi 6:<br>
+            <code>6 + 6 + 6 + 6 = 24</code>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon yellow">🧩</div>
+          <h3>2. Pecah Nilai Tempat</h3>
+          <p>Untuk perkalian bilangan dua angka dengan satu angka, pisahkan puluhan dan satuannya.</p>
+          <div class="example-box">
+            <strong>Contoh: 14 × 5</strong><br>
+            <code>(10 × 5) + (4 × 5)</code><br>
+            <code>= 50 + 20 = 70</code>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon green">🔄</div>
+          <h3>3. Sifat Pertukaran (Komutatif)</h3>
+          <p>Urutan bilangan yang dikalikan dapat ditukar dan hasilnya tetap sama.</p>
+          <div class="example-box">
+            <strong>Contoh: 3 × 15 = 15 × 3</strong><br>
+            Menghitung <code>15 + 15 + 15 = 45</code> jauh lebih cepat daripada menjumlahkan 3 sebanyak 15 kali!
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MINI LATIHAN INTERAKTIF -->
+  <section id="latihan" class="section bg-soft">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PEMANASAN</span>
+        <h2>Kalkulator Visual & Cek Jawaban</h2>
+        <p>Masukkan dua bilangan cacah untuk melihat bentuk penjumlahan berulang dan hasilnya (maksimal 100).</p>
+      </div>
+
+      <div class="sandbox-box">
+        <div class="sandbox-inputs">
+          <div class="input-group">
+            <label for="num-a">Jumlah Kelompok (A)</label>
+            <input type="number" id="num-a" min="1" max="20" value="6" />
+          </div>
+          <span class="times-sign">×</span>
+          <div class="input-group">
+            <label for="num-b">Isi Tiap Kelompok (B)</label>
+            <input type="number" id="num-b" min="1" max="20" value="8" />
+          </div>
+          <button id="btn-calc" class="btn btn-primary">Hitung & Visualkan</button>
+        </div>
+        <div id="sandbox-result" class="sandbox-result">
+          <div class="res-equation">6 × 8 = <strong>48</strong></div>
+          <div class="res-breakdown">Penjumlahan berulang: 8 + 8 + 8 + 8 + 8 + 8 = 48</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONA GAME UTAMA (EMBEDDED MARIO MATH) -->
+  <section id="game-zona" class="section game-section">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag dark">GAME EDUKASI INTERAKTIF</span>
+        <h2>Super Mario: Perkalian Bilangan Cacah Sampai 100</h2>
+        <p>Gunakan tombol panah / <strong>A D</strong> untuk berjalan, <strong>W / Spasi</strong> untuk melompat, dan sundul semua blok <strong>[?]</strong>!</p>
+      </div>
+
+      <div class="game-frame-wrapper">
+        <div class="game-toolbar">
+          <span>🕹️ Mode Terintegrasi</span>
+          <div class="toolbar-actions">
+            <button id="btn-fullscreen" class="tool-btn">⛶ Layar Penuh</button>
+            <a href="games/mario-perkalian/index.html" target="_blank" class="tool-btn">↗ Buka Tab Baru</a>
+          </div>
+        </div>
+        <iframe
+          id="game-iframe"
+          src="games/mario-perkalian/index.html"
+          title="Game Mario Math Perkalian Bilangan Cacah Sampai 100"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Media Pembelajaran Matematika Kelas 4 SD</strong> — Materi Perkalian Bilangan Cacah Sampai 100</p>
+      <small>Siap dipublikasikan di Vercel • HTML5, CSS3 & Vanilla JavaScript</small>
+    </div>
+  </footer>
+
+  <script src="js/portal.js"></script>
+</body>
+</html>
